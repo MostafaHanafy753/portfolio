@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Mostafa Mohammed — Senior PHP Backend Developer</title>
+    <meta
+      name="description"
+      content="Senior PHP & Laravel backend developer with 4+ years building secure, scalable web applications and RESTful APIs. Open to remote opportunities."
+    />
+    <meta
+      property="og:title"
+      content="Mostafa Mohammed — Senior PHP Backend Developer"
+    />
+    <meta
+      property="og:description"
+      content="Building scalable backend systems that power real-world applications."
+    />
+    <meta property="og:type" content="website" />
+
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav>
+      <div class="w">
+        <a href="#top" class="logo">mostafa<b>.dev</b></a>
+        <div class="links" id="nav">
+          <a href="#about">About</a><a href="#skills">Skills</a
+          ><a href="#experience">Experience</a><a href="#projects">Projects</a
+          ><a href="#approach">Approach</a><a href="#education">Education</a
+          ><a href="#contact">Contact</a>
+        </div>
+        <button class="tb" id="tg" aria-label="Toggle light or dark theme">
+          ☾
+        </button>
+      </div>
+    </nav>
+
+    <main id="top">
+      <section class="hero">
+        <div class="w">
+          <div class="hg">
+            <div>
+              <div class="av"><i></i>Open to Remote Opportunities</div>
+              <h1>
+                Building <span>Scalable Backend Systems</span> That Power
+                Real-World Applications.
+              </h1>
+              <p class="mu">
+                I’m Mostafa Mohammed, a Backend Software Developer with 4+ years
+                of experience building secure, scalable, and high-performance
+                web applications and RESTful APIs using PHP, Laravel, and modern
+                backend technologies.
+              </p>
+              <div class="row">
+                <a class="btn p" href="#projects">Explore My Work →</a
+                ><button class="btn" id="cv" type="button">
+                  ⬇ Download My CV
+                </button>
+              </div>
+              <div class="row" style="margin: 0">
+                <a
+                  class="btn"
+                  href="https://github.com/MostafaHanafy753"
+                  target="_blank"
+                  rel="noopener"
+                  >GitHub</a
+                ><a
+                  class="btn"
+                  href="https://www.linkedin.com/in/mostafa-mohamed-i15/"
+                  target="_blank"
+                  rel="noopener"
+                  >LinkedIn</a
+                >
+              </div>
+              <p
+                id="cvm"
+                class="mu"
+                style="font-size: 0.82rem; margin-top: 10px; min-height: 1.2em"
+                role="status"
+              ></p>
+            </div>
+            <div class="term" aria-label="Decorative code terminal">
+              <div class="h">
+                <i></i><i></i><i></i><span>OrderController.php</span>
+              </div>
+              <pre><code><span class="cm">// secure, versioned REST endpoint</span>
+<span class="k">Route</span>::<span class="s">middleware</span>(['auth:api','throttle:60,1'])
+  ->prefix('v1')->group(<span class="k">function</span> () {
+    <span class="k">Route</span>::<span class="s">apiResource</span>('orders', OrderController::<span class="k">class</span>);
+});
+
+<span class="k">public function</span> <span class="s">index</span>(Request $r) {
+  <span class="k">return</span> OrderResource::<span class="s">collection</span>(
+    Order::<span class="s">with</span>('items')
+      ->where('user_id', $r->user()->id)
+      ->paginate(20)
+  );
+}</code></pre>
+            </div>
+          </div>
+          <div class="stats">
+            <div class="g"><b>4+ Years</b><span>Experience</span></div>
+            <div class="g"><b>PHP &amp; Laravel</b><span>Specialist</span></div>
+            <div class="g"><b>RESTful APIs</b><span>Development</span></div>
+            <div class="g"><b>Enterprise</b><span>Applications</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about">
+        <div class="w rv">
+          <div class="ab">
+            <div>
+              <div class="eb">About</div>
+              <h2>A Little About Me</h2>
+              <p>
+                I’m a Backend Software Developer specializing in PHP and
+                Laravel, with more than four years of experience developing and
+                maintaining production-ready web applications, RESTful APIs, and
+                complex business systems.
+              </p>
+              <p>
+                Throughout my career, I’ve contributed to projects across
+                multiple industries, including e-commerce, government systems,
+                ride-hailing platforms, and event management applications.
+              </p>
+              <p>
+                My main focus is building clean, maintainable, secure, and
+                scalable backend architectures. I enjoy solving complex
+                technical challenges, optimizing database performance, and
+                delivering reliable solutions that support real business needs.
+              </p>
+              <p>
+                I also bring experience in web security research, cloud
+                deployment, and working with modern development teams.
+              </p>
+            </div>
+            <div class="g arch">
+              <svg
+                viewBox="0 0 300 320"
+                width="100%"
+                role="img"
+                aria-label="Backend architecture diagram: client, API gateway, Laravel services, MySQL and Redis"
+              >
+                <g fill="none" stroke="var(--c)" stroke-width="1.4">
+                  <rect x="95" y="10" width="110" height="38" rx="9" />
+                  <rect x="95" y="90" width="110" height="38" rx="9" />
+                  <rect x="95" y="170" width="110" height="38" rx="9" />
+                  <rect x="20" y="256" width="110" height="38" rx="9" />
+                  <rect x="170" y="256" width="110" height="38" rx="9" />
+                  <path
+                    d="M150 48v42M150 128v42M150 208v24M150 232H75v24M150 232h75v24"
+                    stroke-dasharray="4 4"
+                  />
+                </g>
+                <g
+                  fill="var(--tx)"
+                  font-family="JetBrains Mono,monospace"
+                  font-size="11"
+                  text-anchor="middle"
+                >
+                  <text x="150" y="34">Client / Mobile</text>
+                  <text x="150" y="114">REST API + JWT</text>
+                  <text x="150" y="194">Laravel Services</text>
+                  <text x="75" y="280">MySQL</text>
+                  <text x="225" y="280">Redis / Queue</text>
+                </g>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills">
+        <div class="w rv">
+          <div class="eb">Toolbox</div>
+          <h2>Technical <span class="gr">Skills</span></h2>
+          <div class="sk" id="sk"></div>
+        </div>
+      </section>
+
+      <section id="experience">
+        <div class="w rv">
+          <div class="eb">Career</div>
+          <h2>Professional Experience</h2>
+          <div class="tl" id="tl"></div>
+        </div>
+      </section>
+
+      <section id="projects">
+        <div class="w rv">
+          <div class="eb">Selected Work</div>
+          <h2>Featured Projects</h2>
+          <p class="mu">
+            Project links and repositories will be added once public versions
+            are available.
+          </p>
+          <div
+            class="fl"
+            id="fl"
+            role="group"
+            aria-label="Filter projects by category"
+          ></div>
+          <div class="pg" id="pg"></div>
+        </div>
+      </section>
+
+      <section id="approach">
+        <div class="w rv">
+          <div class="eb">Philosophy</div>
+          <h2>How I Approach Backend Engineering</h2>
+          <div class="ph">
+            <div class="g">
+              <div class="ic">📈</div>
+              <h3>Scalability First</h3>
+              <p>
+                Building systems designed to handle growing users, data, and
+                business requirements.
+              </p>
+            </div>
+            <div class="g">
+              <div class="ic">🔒</div>
+              <h3>Security by Design</h3>
+              <p>
+                Prioritizing secure authentication, authorization, and
+                application architecture.
+              </p>
+            </div>
+            <div class="g">
+              <div class="ic">⚡</div>
+              <h3>Performance Matters</h3>
+              <p>
+                Optimizing database queries, caching strategies, and API
+                response times.
+              </p>
+            </div>
+            <div class="g">
+              <div class="ic">🧩</div>
+              <h3>Clean &amp; Maintainable Code</h3>
+              <p>
+                Following structured architecture, reusable components, and
+                maintainable development practices.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="education">
+        <div class="w rv">
+          <div class="eb">Education</div>
+          <h2>Education</h2>
+          <div class="g ed">
+            <h3>Bachelor’s Degree in Computer Science</h3>
+            <p class="mu">
+              Faculty of Computer Science and Information Systems – October 6
+              University
+            </p>
+            <p
+              class="mu"
+              style="font: 0.8rem 'JetBrains Mono', monospace; color: var(--c)"
+            >
+              October 2017 – July 2021 | Giza, Egypt
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="w rv">
+          <div class="eb">Contact</div>
+          <h2>
+            Have a Backend Challenge?
+            <span class="gr">Let’s Build Something Great.</span>
+          </h2>
+          <p class="mu">
+            I’m always interested in discussing challenging backend projects,
+            scalable systems, and exciting opportunities with ambitious teams.
+          </p>
+          <div class="ct">
+            <ul>
+              <li>
+                <a class="g" href="mailto:moustafa.hanafy1566@gmail.com"
+                  ><small>Email</small>moustafa.hanafy1566@gmail.com</a
+                >
+              </li>
+              <li>
+                <a class="g" href="tel:+201100900930"
+                  ><small>Phone</small>+201100900930</a
+                >
+              </li>
+              <li>
+                <a
+                  class="g"
+                  href="https://www.linkedin.com/in/mostafa-mohamed-i15/"
+                  target="_blank"
+                  rel="noopener"
+                  ><small>LinkedIn</small>mostafa-mohamed-i15</a
+                >
+              </li>
+              <li>
+                <a
+                  class="g"
+                  href="https://github.com/MostafaHanafy753"
+                  target="_blank"
+                  rel="noopener"
+                  ><small>GitHub</small>MostafaHanafy753</a
+                >
+              </li>
+              <li class="g" style="padding: 14px 16px">
+                <small>Location</small>Beni Suef, Egypt
+              </li>
+            </ul>
+            <form class="g" id="f" novalidate>
+              <label>Name<input name="n" required autocomplete="name" /></label>
+              <label
+                >Email<input
+                  name="e"
+                  type="email"
+                  required
+                  autocomplete="email"
+              /></label>
+              <label>Subject<input name="s" required /></label>
+              <label
+                >Message<textarea name="m" rows="5" required></textarea>
+              </label>
+              <button class="btn p" type="submit">Send Message</button>
+              <div id="st" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      © <span id="y"></span> Mostafa Mohammed · Senior PHP Backend Developer
+    </footer>
+
+    <script src="main.js"></script>
+
+  </body>
+</html>
